@@ -1,0 +1,27 @@
+
+
+# ML Extended
+mlflow==2.7.1
+dvc[all]==3.25.0
+optuna==3.3.0
+
+# Deep Learning (optionnel)
+# tensorflow==2.13.0
+# torch==2.0.0
+
+# NLP
+spacy==3.6.1
+transformers==4.33.2
+
+# Visualization
+matplotlib==3.7.2
+seaborn==0.12.2
+plotly==5.16.1
+
+# Notebooks
+jupyter==1.0.0
+notebook==7.0.3
+
+# Model Monitoring
+evidently==0.4.7
+great-expectations==0.17.12
